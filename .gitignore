@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Ignore PDF homework files so they don't get pushed to GitHub
+*.pdf
+
+# Depending on the file size, you might want to ignore the TIF file if you don't want it on GitHub
+# If it's larger than 100MB, GitHub will reject it. Yours is ~18MB so it's fine, but uncomment below if you want to hide it.
+# multispectral.tif
